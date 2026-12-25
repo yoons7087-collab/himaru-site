@@ -219,3 +219,5 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
   .namebox-mark{width:64px;height:64px;border-radius:14px}
   .namebox-mark img{width:40px}
 }
+/* 첫 화면 심볼: 금색이 보이게 조금 밝히고 작게 (2026-12-26) */
+.hero-mark{width:330px;opacity:.34}
