@@ -136,3 +136,31 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
   .btn-sub{display:flex;padding:14px 12px;font-size:15.5px;letter-spacing:-.01em}
   .foot .wrap{flex-direction:column;align-items:flex-start}
 }
+
+/* 대표 소개 */
+.ceo{display:grid;grid-template-columns:280px 1fr;gap:48px;align-items:start}
+.ceo-id{text-align:center}
+.ceo-id img{width:240px;height:240px;margin:0 auto 18px}
+.ceo-name{font-size:26px;font-weight:800;color:var(--navy);margin:0;letter-spacing:.08em}
+.ceo-role{margin:2px 0 0;color:var(--gold-d);font-weight:700}
+.ceo-msg{margin:0 0 34px;padding:0 0 0 20px;border-left:4px solid var(--gold);font-size:18px}
+.ceo-msg p{margin:0 0 6px}
+.ceo-body h3{margin:28px 0 12px}
+.ceo-tags{display:flex;flex-wrap:wrap;gap:8px 10px;margin:0;padding:0;list-style:none}
+.ceo-tags li{background:var(--gray);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:15.5px}
+.ceo-list{margin:0;padding-left:1.1em}
+.ceo-list li{margin:3px 0}
+.ceo-edu{width:100%;border-collapse:collapse;font-size:15.5px}
+.ceo-edu th{text-align:left;color:var(--muted);font-weight:700;font-size:14px;border-bottom:2px solid var(--navy);padding:8px 10px}
+.ceo-edu td{border-bottom:1px solid var(--line);padding:11px 10px;vertical-align:top}
+.ceo-edu td:first-child{font-weight:700;color:var(--navy);white-space:nowrap}
+@media (max-width:760px){
+  .ceo{grid-template-columns:1fr;gap:28px}
+  .ceo-id img{width:180px;height:180px}
+  .ceo-msg{font-size:16.5px}
+  .ceo-edu thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .ceo-edu tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}
+  .ceo-edu td{display:block;border:0;padding:1px 0}
+  .ceo-edu td:first-child{white-space:normal}
+  .ceo-edu td:last-child{color:var(--muted)}
+}
