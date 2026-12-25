@@ -4,28 +4,219 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>하이마루 | 중소기업경영기획실</title>
-<meta name="description" content="하이마루 · 중소기업경영기획실. 홈페이지를 준비하고 있습니다.">
-<style>
-  html,body{margin:0;height:100%}
-  body{display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#182440,#0f1830);color:#fff;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;text-align:center}
-  .w{padding:32px}
-  .s{color:#D4AF37;letter-spacing:.1em;font-size:15px}
-  h1{font-size:44px;margin:12px 0 8px}
-  .bar{width:64px;height:3px;background:#D4AF37;margin:18px auto}
-  p{opacity:.85;line-height:1.7}
-  a.b{display:inline-block;margin-top:22px;padding:12px 26px;border-radius:999px;background:#D4AF37;color:#182440;font-weight:bold;text-decoration:none}
-  .l{margin-top:26px;font-size:14px}
-  .l a{color:#fff;opacity:.8;margin:0 10px}
-</style>
+<meta name="description" content="대표님 회사의 경영기획실이 되어 드립니다. 대표님 혼자 챙기기 어려운 경영 과제를 공고·법령·재무 자료를 근거로 함께 점검하고 정리합니다. 신청과 결정은 대표님이 직접 하실 수 있도록, 준비와 판단을 돕습니다.">
+<meta name="theme-color" content="#182440">
+<link rel="canonical" href="https://himaru.net/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="하이마루">
+<meta property="og:title" content="하이마루 | 중소기업경영기획실">
+<meta property="og:description" content="대표님 회사의 경영기획실이 되어 드립니다. 대표님 혼자 챙기기 어려운 경영 과제를 공고·법령·재무 자료를 근거로 함께 점검하고 정리합니다.">
+<meta property="og:url" content="https://himaru.net/">
+<meta property="og:image" content="https://himaru.net/assets/og-image.png">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="560">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<div class="w">
-  <div class="s">중소기업경영기획실</div>
-  <h1>하이마루</h1>
-  <div class="bar"></div>
-  <p>홈페이지를 준비하고 있습니다.<br>궁금한 점은 카카오톡으로 편하게 문의해 주세요.</p>
-  <a class="b" href="https://pf.kakao.com/_fGVkX/chat">카카오톡 문의</a>
-  <div class="l"><a href="https://www.youtube.com/@부장하이마루">유튜브</a><a href="https://blog.naver.com/bujanghimaru">블로그</a><a href="https://www.instagram.com/bujanghimaru">인스타그램</a></div>
-</div>
+
+<!-- 0. 위쪽 고정 메뉴 -->
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="하이마루 처음으로"><img src="assets/logo.png" alt="" width="446" height="96"><span>하이마루</span></a>
+    <nav class="nav" id="main-nav" aria-label="주 메뉴">
+      <a href="#service">서비스</a>
+      <a href="#about">소개</a>
+      <a href="#process">진행 절차</a>
+      <a href="#content">콘텐츠</a>
+      <!-- 대표 소개 메뉴: 1차 숨김. 공개할 때 '콘텐츠'와 '문의' 사이에 넣습니다. -->
+      <a href="#contact">문의</a>
+    </nav>
+    <a class="btn btn-kakao btn-top" href="https://pf.kakao.com/_fGVkX/chat" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.8 5.3 4.6 6.7L5.7 21.2c-.1.4.3.7.6.5l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>카카오톡 문의</a>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="main-nav" aria-label="메뉴 열기"><span aria-hidden="true">&#8801;</span></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 1. 첫 화면 -->
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">중소기업경영기획실 · 하이마루</p>
+    <h1>대표님 회사의 경영기획실이 되어 드립니다</h1>
+    <p class="lead">
+      <span>대표님 혼자 챙기기 어려운 경영 과제를 공고·법령·재무 자료를 근거로 함께 점검하고 정리합니다.</span>
+      <span>신청과 결정은 대표님이 직접 하실 수 있도록, 준비와 판단을 돕습니다.</span>
+    </p>
+    <ul class="fields" aria-label="다섯 분야">
+      <li><a href="#svc-1">정부지원사업</a></li><li><a href="#svc-2">기업신용</a></li><li><a href="#svc-3">기업인증</a></li><li><a href="#svc-4">특허전략</a></li><li><a href="#svc-5">절세전략</a></li>
+    </ul>
+    <a class="btn btn-kakao btn-main" href="https://pf.kakao.com/_fGVkX/chat" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.8 5.3 4.6 6.7L5.7 21.2c-.1.4.3.7.6.5l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>카카오톡으로 편하게 문의하기</a>
+    <p class="note">카카오톡 채널 상담 시간 09:00~18:00 · 간단한 질문도 편하게 남겨 주세요</p>
+  </div>
+</section>
+
+<!-- 2. 서비스 5분야 -->
+<section class="sec" id="service">
+  <div class="wrap">
+    <h2>하이마루가 함께 살펴보는 다섯 가지</h2>
+    <div class="cards">
+      <article class="card" id="svc-1">
+        <span class="no">01</span>
+        <h3>정부지원사업</h3>
+        <ul>
+          <li>우리 회사가 살펴볼 만한 지원사업·정책자금 공고와 공식 신청 절차를 안내합니다.</li>
+          <li>신청 자격과 준비 서류를 대표님이 직접 확인하실 수 있도록 점검 항목으로 정리합니다.</li>
+          <li>사업계획서에 담을 회사 강점과 준비 방향을 함께 정리합니다.</li>
+        </ul>
+        <p class="bound">하이마루의 정책자금·지원사업 준비 지원은 <strong>신청 대행이나 심사 개입이 아닙니다.</strong> 신청은 대표님이 해당 기관의 공식 절차로 직접 하시며, 하이마루는 신청·심사·선정 결과를 대신하거나 보장하지 않습니다.</p>
+      </article>
+      <article class="card" id="svc-2">
+        <span class="no">02</span>
+        <h3>기업신용</h3>
+        <ul>
+          <li>회사의 신용 상태와 재무 자료를 함께 살펴봅니다.</li>
+          <li>평가에 영향을 줄 수 있는 항목과 개선할 점을 정리합니다.</li>
+          <li>금융기관 상담 전에 준비할 자료를 점검합니다.</li>
+        </ul>
+      </article>
+      <article class="card" id="svc-3">
+        <span class="no">03</span>
+        <h3>기업인증</h3>
+        <ul>
+          <li>벤처기업, 이노비즈, 메인비즈 등 회사에 맞는 인증을 함께 검토합니다.</li>
+          <li>인증별 요건과 준비 서류를 공식 자료 기준으로 정리합니다.</li>
+          <li>인증 뒤에 활용할 수 있는 제도와 사후관리할 점을 안내합니다.</li>
+        </ul>
+      </article>
+      <article class="card" id="svc-4">
+        <span class="no">04</span>
+        <h3>특허전략</h3>
+        <ul>
+          <li>회사가 가진 기술과 아이디어, 지식재산 현황을 함께 정리합니다.</li>
+          <li>특허·상표 등 검토가 필요한 사항을 짚어 드립니다.</li>
+          <li>지식재산을 인증·지원사업과 연결해 활용할 방향을 검토합니다.</li>
+        </ul>
+        <!-- 1차: 변리사 연계 문구를 넣지 않음(지시). 문안 원문: "필요한 경우 자격을 갖춘 변리사와 연계하거나 문의하시도록 안내해 드립니다." -->
+        <p class="bound">특허·상표의 <strong>출원·심판 등 대리와 감정은 변리사의 업무</strong>입니다. 필요한 경우 자격을 갖춘 변리사에게 문의하시도록 안내해 드립니다.</p>
+      </article>
+      <article class="card wide" id="svc-5">
+        <span class="no">05</span>
+        <h3>절세전략</h3>
+        <ul>
+          <li>회사가 검토해 볼 만한 세액공제·감면 제도를 공식 자료에서 찾아 정리합니다.</li>
+          <li>제도별 요건과 사후관리 조건 가운데 확인할 항목을 정리합니다.</li>
+          <li>세무대리인과 상의하실 내용을 미리 정리해 드립니다.</li>
+        </ul>
+        <!-- 1차: 세무대리인 연계 문구를 넣지 않음(지시). 문안 원문: "적용 여부와 신고·신청은 세무대리인과 확인하시도록 안내하고, 필요한 경우 자격을 갖춘 전문가와 연계해 드립니다." -->
+        <p class="bound">세금 <strong>신고·신청의 대리와 개별 적용 여부 판단은 세무대리인의 업무</strong>입니다. 적용 여부와 신고·신청은 세무대리인과 확인하시도록 안내해 드립니다.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3. 하이마루 소개 -->
+<section class="sec alt" id="about">
+  <div class="wrap">
+    <h2>하이마루의 운영 원칙</h2>
+    <div class="principles">
+      <div class="pbox do">
+        <h3>하이마루가 하는 것</h3>
+        <ul>
+          <li>공고·법령·재무 자료처럼 확인할 수 있는 근거로 설명드립니다</li>
+          <li>회사 상황을 먼저 듣고, 살펴볼 과제와 확인할 점을 정리합니다</li>
+          <li>선택지를 정리해 드리고, 최종 판단은 대표님께서 하시도록 돕습니다</li>
+        </ul>
+      </div>
+      <div class="pbox dont">
+        <h3>하이마루가 하지 않는 것</h3>
+        <ul>
+          <li>결과를 과장하거나 약속하지 않습니다</li>
+          <li>정책자금·지원사업 신청을 대행하거나 심사에 관여하지 않습니다</li>
+          <li>변리사·세무대리인 등 자격이 필요한 업무를 대신하지 않습니다</li>
+        </ul>
+      </div>
+    </div>
+    <!-- '하이마루라는 이름'(HI는 열린 AI…) 구역: 로고가 능선 심볼(시안 C)로 바뀌어 맞지 않을 수 있어 1차에서 뺌. 대표님 확인 뒤 다시 넣습니다. -->
+  </div>
+</section>
+
+<!-- 4. 진행 절차 -->
+<section class="sec" id="process">
+  <div class="wrap">
+    <h2>이렇게 진행합니다</h2>
+    <ol class="steps">
+      <li><b>상담</b>카카오톡으로 회사 상황과 고민하시는 점을 편하게 말씀해 주세요.</li>
+      <li><b>진단</b>회사 자료를 바탕으로 지금 상태와 살펴볼 과제를 함께 점검합니다.</li>
+      <li><b>제안</b>다섯 분야 가운데 우선 살펴볼 과제와 준비 방법을 정리해 말씀드립니다.</li>
+      <li><b>실행 준비</b>대표님이 결정하신 내용을 직접 진행하실 수 있도록 준비 자료와 일정을 함께 정리합니다. 자격이 필요한 업무는 해당 전문가에게 문의하시도록 안내해 드립니다.</li>
+    </ol>
+    <a class="btn btn-kakao btn-sub" href="https://pf.kakao.com/_fGVkX/chat" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.8 5.3 4.6 6.7L5.7 21.2c-.1.4.3.7.6.5l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>우리 회사 상황 물어보기 (카카오톡)</a>
+  </div>
+</section>
+
+<!-- 5. 콘텐츠 -->
+<section class="sec alt" id="content">
+  <div class="wrap">
+    <h2>영상과 글로 먼저 만나 보세요</h2>
+    <p class="intro">하이마루가 운영하는 공식 채널 '부장하이마루'에서 영상과 글로 실무 정보를 전해 드립니다.</p>
+    <div class="channels">
+      <div class="ch">
+        <h3>유튜브 @부장하이마루</h3>
+        <p>중소기업 대표님께 실무에 바로 쓰는 경영 정보를 영상으로 전해 드립니다.</p>
+        <!-- 대표 영상 제목: 게시 후 채움 -->
+        <a class="btn btn-line" href="https://www.youtube.com/@부장하이마루" target="_blank" rel="noopener">유튜브 보기</a>
+      </div>
+      <div class="ch">
+        <h3>네이버 블로그 부장하이마루</h3>
+        <p>정부지원사업, 기업신용, 기업인증, 특허전략, 절세전략 소식을 글로 정리해 드립니다.</p>
+        <!-- 대표 글 제목: 게시 후 채움 -->
+        <a class="btn btn-line" href="https://blog.naver.com/bujanghimaru" target="_blank" rel="noopener">블로그 보기</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. 대표 소개: 1차 숨김(구역·메뉴 모두). 자료(사진 사용 여부·인사말·이름·경력·자격)를 받은 뒤 이 자리에 넣습니다. -->
+
+<!-- 7. 문의 -->
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <h2>카카오톡으로 편하게 문의해 주세요</h2>
+    <p>하이마루 카카오톡 채널에서 문의를 받고 있습니다.</p>
+    <p>업종, 법인·개인사업자 여부, 궁금하신 분야를 한두 줄로 남겨 주시면 됩니다.</p>
+    <!-- 대표님 확인: 답변 방식 안내 문장(예: "남겨 주신 내용을 확인한 뒤 답변드립니다.") 쓸지 여부 -->
+    <p class="hours">카카오톡 채널 상담 시간: 09:00~18:00</p>
+    <!-- 대표님 확인: 상담 요일·휴무일 -->
+    <a class="btn btn-kakao btn-main" href="https://pf.kakao.com/_fGVkX/chat" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.8 5.3 4.6 6.7L5.7 21.2c-.1.4.3.7.6.5l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>하이마루 카카오톡 채널로 문의하기</a>
+    <p class="note">간단한 질문도 편하게 남겨 주세요</p>
+  </div>
+</section>
+
+</main>
+
+<!-- 8. 아래쪽 회사 정보 -->
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <img src="assets/logo-navy.png" alt="" width="452" height="96">
+      <p class="name">하이마루 | 중소기업경영기획실</p>
+      <p class="biz">사업자등록번호: 215-10-47173 | 전화: <a href="tel:1533-7107">1533-7107</a></p>
+      <p class="biz">상호: 기업마루 | 대표자: 윤상용 | 서울특별시 송파구</p>
+    </div>
+    <nav class="links" aria-label="하이마루 채널">
+      <a href="https://pf.kakao.com/_fGVkX/chat" target="_blank" rel="noopener">카카오톡 문의</a>
+      <a href="https://www.youtube.com/@부장하이마루" target="_blank" rel="noopener">유튜브</a>
+      <a href="https://blog.naver.com/bujanghimaru" target="_blank" rel="noopener">블로그</a>
+      <a href="https://www.instagram.com/bujanghimaru" target="_blank" rel="noopener">인스타그램</a>
+      <a href="https://www.threads.com/@bujanghimaru" target="_blank" rel="noopener">스레드</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/menu.js" defer></script>
 </body>
 </html>
