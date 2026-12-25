@@ -178,3 +178,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
   .trust .t-lead{display:block;font-size:13.5px}
   .trust .t-sep{display:none}
 }
+/* 누르기 쉬운 크기 (2026-12-26) */
+.brand{min-height:44px}
+.foot .biz a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
+.foot .links{gap:4px 8px}
+.foot .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px}
