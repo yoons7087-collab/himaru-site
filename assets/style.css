@@ -185,3 +185,4 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .foot .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px}
 .fields{gap:10px}
 .fields a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;font-size:16px}
+.foot .biz a{padding:0}
