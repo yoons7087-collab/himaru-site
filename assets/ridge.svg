@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 121 116" width="484" height="464">
+  <title>하이마루 능선 심볼 (장식용)</title>
+  <g fill="none" stroke="#D4AF37" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="0,100 30,40 60,100"/>
+    <polyline points="30,100 80,0 105,50"/>
+  </g>
+</svg>
