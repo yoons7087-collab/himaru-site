@@ -164,3 +164,17 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
   .ceo-edu td:first-child{white-space:normal}
   .ceo-edu td:last-child{color:var(--muted)}
 }
+
+/* 신뢰 한 줄 띠 (대표 수행 이력, 누르면 대표 소개로) */
+.nw{white-space:nowrap}
+.trust{background:var(--navy);border-top:2px solid var(--gold);color:#e3e8f2}
+.trust-link{display:block;padding:16px 0;font-size:16px;font-weight:600;color:#e3e8f2;text-decoration:none;letter-spacing:-.005em}
+.trust-link:hover .t-body{text-decoration:underline;text-underline-offset:3px}
+.trust .t-lead{color:var(--gold);font-weight:700}
+.trust .t-sep{color:rgba(212,175,55,.7)}
+.trust .t-go{color:var(--gold);margin-left:8px;font-weight:700}
+@media (max-width:760px){
+  .trust-link{padding:12px 0;font-size:15px;line-height:1.55}
+  .trust .t-lead{display:block;font-size:13.5px}
+  .trust .t-sep{display:none}
+}
