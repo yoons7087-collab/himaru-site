@@ -221,3 +221,5 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 }
 /* 첫 화면 심볼: 금색이 보이게 조금 밝히고 작게 (2026-12-26) */
 .hero-mark{width:330px;opacity:.34}
+.ceo-id img{width:240px;height:319px;object-fit:cover;border-radius:16px;box-shadow:0 8px 24px rgba(24,36,64,.18)}
+@media (max-width:760px){.ceo-id img{width:180px;height:239px}}
