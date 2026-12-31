@@ -219,3 +219,34 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .hero-mark{width:330px;opacity:.34}
 .ceo-id img{width:240px;height:240px;object-fit:cover;border-radius:16px;box-shadow:0 8px 24px rgba(24,36,64,.18)}
 @media (max-width:760px){.ceo-id img{width:180px;height:180px}}
+
+/* 사진 배경 시안 (2027-01 시안, 콘텐츠 첫 장과 같은 시안 B 사무실 회의실 사진 · Pexels 17739892) */
+/* 1) 첫 화면: 사진 위에 남색 반투명 그라데이션. 글자가 있는 왼쪽을 더 진하게 */
+.hero{background:
+  linear-gradient(100deg,rgba(15,24,48,.95) 0%,rgba(24,36,64,.88) 48%,rgba(24,36,64,.66) 100%),
+  url(photo-hero.webp) center 45%/cover no-repeat,
+  linear-gradient(180deg,var(--navy),var(--navy-2))}
+@media (max-width:760px){
+  .hero{background:
+    linear-gradient(180deg,rgba(15,24,48,.90) 0%,rgba(24,36,64,.86) 55%,rgba(15,24,48,.94) 100%),
+    url(photo-hero.webp) 62% center/cover no-repeat,
+    var(--navy)}
+}
+/* 2) 회사 소개: 제목 부분에 사진 띠 */
+#company{position:relative;padding-top:0}
+#company::before{content:"";position:absolute;left:0;right:0;top:0;height:230px;background:
+  linear-gradient(90deg,rgba(15,24,48,.93) 0%,rgba(24,36,64,.82) 55%,rgba(24,36,64,.70) 100%),
+  url(photo-band.webp) center 55%/cover no-repeat,var(--navy)}
+#company .wrap{position:relative}
+#company h2{color:#fff;height:230px;padding-top:70px;margin-bottom:56px}
+@media (max-width:760px){
+  #company::before{height:170px}
+  #company h2{height:170px;padding-top:50px;margin-bottom:36px}
+}
+/* 3) 문의 구역: 사진 위에 남색 그라데이션 */
+.contact{background:
+  linear-gradient(100deg,rgba(15,24,48,.94) 0%,rgba(24,36,64,.86) 55%,rgba(24,36,64,.72) 100%),
+  url(photo-band.webp) center 40%/cover no-repeat,var(--navy)}
+@media (max-width:760px){
+  .contact{background:linear-gradient(180deg,rgba(15,24,48,.90),rgba(24,36,64,.90)),url(photo-band.webp) 62% center/cover no-repeat,var(--navy)}
+}
