@@ -1,6 +1,6 @@
 /* 하이마루 1차 사이트 (1차 반영) */
 :root{
-  --navy:#182440; --navy-2:#0f1830; --gold:#D4AF37; --gold-d:#7a6014;
+  --navy:#182440; --navy-2:#0f1830; --gold:#40BCFC; --gold-d:#2356d3; /* 2027-01-01 금색→로고 파랑 (옛값 #D4AF37 · #7a6014) */
   --ink:#1d2433; --muted:#5a6275; --line:#e3e6ec; --gray:#f4f5f8; --white:#fff;
   --wrap:1120px;
 }
@@ -37,8 +37,8 @@ a{color:inherit}
 .hero .lead{font-size:19px;color:#dfe4ee;max-width:860px;margin:0 0 26px}
 .hero .lead span{display:block}
 .fields{display:flex;flex-wrap:wrap;gap:8px 10px;margin:0 0 36px;padding:0;list-style:none}
-.fields a{display:inline-block;border:1px solid rgba(212,175,55,.6);color:#f3e7bd;border-radius:999px;padding:4px 14px;font-size:15px;text-decoration:none}
-.fields a:hover{background:rgba(212,175,55,.16);border-color:var(--gold)}
+.fields a{display:inline-block;border:1px solid rgba(64,188,252,.6);color:#d6effe;border-radius:999px;padding:4px 14px;font-size:15px;text-decoration:none}
+.fields a:hover{background:rgba(64,188,252,.16);border-color:var(--gold)}
 .btn-main{padding:16px 30px;font-size:18px}
 .note{font-size:14px;margin:12px 0 0;color:#b9c1d3}
 
@@ -167,7 +167,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .trust-link{display:block;padding:16px 0;font-size:16px;font-weight:600;color:#e3e8f2;text-decoration:none;letter-spacing:-.005em}
 .trust-link:hover .t-body{text-decoration:underline;text-underline-offset:3px}
 .trust .t-lead{color:var(--gold);font-weight:700}
-.trust .t-sep{color:rgba(212,175,55,.7)}
+.trust .t-sep{color:rgba(64,188,252,.7)}
 .trust .t-go{color:var(--gold);margin-left:8px;font-weight:700}
 @media (max-width:760px){
   .trust-link{padding:12px 0;font-size:15px;line-height:1.55}
