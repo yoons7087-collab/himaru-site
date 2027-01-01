@@ -250,3 +250,48 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 @media (max-width:760px){
   .contact{background:linear-gradient(180deg,rgba(15,24,48,.90),rgba(24,36,64,.90)),url(photo-band.webp) 62% center/cover no-repeat,var(--navy)}
 }
+
+/* 밝은 바탕 전환 (2027-01-01 대표님 지시: 콘텐츠와 같은 흰색→연하늘, 글자 남색, 강조 진한 파랑 #2356d3, 선·점 하늘색 #40BCFC)
+   옛 남색 바탕은 위 규칙 그대로 남아 있고, 이 묶음만 지우면 되돌아갑니다. */
+:root{--sky-bg:#eef4fb;--sky-bg2:#dce8f5;--sub:#33405c}
+.hero{color:var(--navy);background:
+  linear-gradient(100deg,rgba(250,252,255,.95) 0%,rgba(240,246,252,.88) 48%,rgba(220,232,245,.58) 100%),
+  url(photo-hero.webp) center 45%/cover no-repeat,var(--sky-bg)}
+@media (max-width:760px){
+  .hero{background:
+    linear-gradient(180deg,rgba(246,250,255,.92) 0%,rgba(240,246,252,.88) 55%,rgba(232,240,249,.95) 100%),
+    url(photo-hero.webp) 62% center/cover no-repeat,var(--sky-bg)}
+}
+.hero .eyebrow{color:var(--gold-d)}
+.hero .lead{color:var(--sub)}
+.fields a{border-color:rgba(35,86,211,.35);color:var(--gold-d);background:rgba(255,255,255,.6)}
+.fields a:hover{background:rgba(64,188,252,.14);border-color:var(--gold)}
+.hero .note{color:#5a6680}
+.hero-mark{opacity:.28}
+#company::before{background:
+  linear-gradient(90deg,rgba(250,252,255,.94) 0%,rgba(240,246,252,.86) 55%,rgba(220,232,245,.66) 100%),
+  url(photo-band.webp) center 55%/cover no-repeat,var(--sky-bg)}
+#company h2{color:var(--navy)}
+.contact{color:var(--ink);background:
+  linear-gradient(100deg,rgba(250,252,255,.95) 0%,rgba(240,246,252,.88) 55%,rgba(220,232,245,.70) 100%),
+  url(photo-band.webp) center 40%/cover no-repeat,var(--sky-bg)}
+@media (max-width:760px){
+  .contact{background:linear-gradient(180deg,rgba(246,250,255,.92),rgba(236,243,251,.94)),url(photo-band.webp) 62% center/cover no-repeat,var(--sky-bg)}
+}
+.contact h2{color:var(--navy)}
+.contact p{color:var(--sub)}
+.contact .hours{color:var(--navy)}
+.contact .note{color:#5a6680}
+.pbox.do{background:var(--sky-bg);color:var(--ink);border:1px solid #cfdcee}
+.pbox.do h3{color:var(--gold-d)}
+.pbox.do li::before{color:var(--gold-d)}
+.steps li::before{background:var(--gold-d);color:#fff}
+.trust{background:var(--sky-bg);color:var(--ink);border-top:2px solid var(--gold);border-bottom:1px solid #cfdcee}
+.trust-link{color:var(--ink)}
+.trust .t-lead,.trust .t-go{color:var(--gold-d)}
+.trust .t-sep{color:rgba(35,86,211,.5)}
+.namebox-mark{background:var(--sky-bg);border:1px solid #cfdcee}
+.foot{background:var(--sky-bg);border-top:1px solid #cfdcee;color:#5a6275}
+.foot .name{color:var(--navy)}
+.foot .biz a,.foot .links a{color:var(--sub)}
+.foot .biz a:hover,.foot .links a:hover{color:var(--gold-d)}
